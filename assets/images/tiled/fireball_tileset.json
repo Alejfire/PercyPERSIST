@@ -1,0 +1,14 @@
+{ "columns":6,
+ "image":"img_fireball_tile_set.png",
+ "imageheight":16,
+ "imagewidth":96,
+ "margin":0,
+ "name":"fireball_tileset",
+ "spacing":0,
+ "tilecount":6,
+ "tiledversion":"1.11.2",
+ "tileheight":16,
+ "tilewidth":16,
+ "type":"tileset",
+ "version":"1.10"
+}
