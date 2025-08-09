@@ -1,10 +1,8 @@
-# persist
+# Percy... PERSIST
 
-A new Flutter project.
+A simple mobile game where Percy must PERSIST.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
+This project was made using Flutter and Bonfire v3.
 
 A few resources to get you started if this is your first Flutter project:
 
